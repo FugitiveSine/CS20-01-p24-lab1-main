@@ -1,0 +1,6 @@
+# ignore any generated binaries with the default extension
+*.out
+# the debugger will produce binaries of the same name as the source files:
+# ignore those too
+lab01-part-a
+lab01-part-b
